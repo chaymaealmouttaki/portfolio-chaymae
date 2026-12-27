@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="CV web de Chaymae Al Mouttaki, pilote EBOM et étudiant en M2I.">
+  <meta name="theme-color" content="#0b817c">
+  <title>CV — Chaymae Al Mouttaki</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #19384b;
+      --muted: #587080;
+      --teal: #087f83;
+      --teal-dark: #06676c;
+      --gold: #e2ae4a;
+      --paper: #fbfaf6;
+      --white: #fff;
+      --line: #dce8e7;
+      --shadow: 0 18px 50px rgba(21, 58, 82, .10);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: linear-gradient(135deg, #eaf7f4 0%, #fbfaf6 65%);
+      color: var(--ink);
+      font: 16px/1.65 "Segoe UI", Arial, sans-serif;
+    }
+    a { color: inherit; }
+    .wrap { width: min(1120px, calc(100% - 40px)); margin: 0 auto; }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 5;
+      background: rgba(251, 250, 246, .94);
+      border-bottom: 1px solid rgba(220, 232, 231, .85);
+      backdrop-filter: blur(12px);
+    }
+    .nav {
+      min-height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+    .brand {
+      color: var(--ink);
+      font-size: .96rem;
+      font-weight: 800;
+      letter-spacing: .03em;
+      text-decoration: none;
+    }
+    .nav-links { display: flex; gap: 18px; }
+    .nav-links a {
+      color: var(--muted);
+      font-size: .9rem;
+      font-weight: 650;
+      text-decoration: none;
+    }
+    .nav-links a:hover { color: var(--teal); }
+    main { padding: 64px 0; }
+    .cv-layout {
+      display: grid;
+      grid-template-columns: 280px minmax(0, 1fr);
+      gap: 28px;
+    }
+    .profile, .cv-card {
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: var(--white);
+      box-shadow: var(--shadow);
+    }
+    .profile {
+      align-self: start;
+      padding: 24px;
+      text-align: center;
+    }
+    .portrait {
+      display: block;
+      width: 180px;
+      height: 180px;
+      margin: 0 auto 18px;
+      border: 8px solid #eaf7f4;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+    h1 { margin: 0 0 4px; font-size: 1.7rem; line-height: 1.15; }
+    .role { color: var(--teal); font-weight: 750; }
+    .profile p { color: var(--muted); }
+    .button {
+      display: inline-flex;
+      min-height: 48px;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      margin-top: 8px;
+      padding: 0 19px;
+      border-radius: 9px;
+      background: var(--teal);
+      box-shadow: 0 9px 22px rgba(8, 127, 131, .20);
+      color: var(--white);
+      font-size: .93rem;
+      font-weight: 750;
+      text-decoration: none;
+    }
+    .button:hover { background: var(--teal-dark); }
+    .cv-card { padding: 32px; }
+    .eyebrow {
+      color: var(--teal);
+      font-size: .78rem;
+      font-weight: 800;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+    h2 {
+      margin: 8px 0 22px;
+      font-size: 2.2rem;
+      letter-spacing: -.04em;
+    }
+    h3 { margin: 0 0 4px; }
+    .section { margin-top: 24px; }
+    .section:first-of-type { margin-top: 0; }
+    .section h3 {
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--line);
+      color: var(--teal);
+    }
+    .item { padding: 14px 0 4px; }
+    .item strong { display: block; }
+    .item span { color: var(--muted); font-size: .9rem; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 12px; }
+    .tag {
+      padding: 7px 10px;
+      border-radius: 999px;
+      background: #eaf7f4;
+      color: var(--ink);
+      font-size: .86rem;
+      font-weight: 700;
+    }
+    footer { border-top: 1px solid var(--line); color: var(--muted); }
+    .footer-inner {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .footer-inner a { color: var(--teal); text-decoration: none; font-weight: 700; }
+    @media (max-width: 760px) {
+      .cv-layout { grid-template-columns: 1fr; }
+      .profile { position: static; }
+      .nav { align-items: flex-start; flex-direction: column; justify-content: center; padding: 12px 0; }
+      .nav-links { flex-wrap: wrap; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <nav class="wrap nav" aria-label="Navigation principale">
+      <a class="brand" href="index.html">CHAYMAE AL MOUTTAKI</a>
+      <div class="nav-links">
+        <a href="index.html">Portfolio</a>
+        <a href="cv.html">CV</a>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <div class="wrap cv-layout">
+      <aside class="profile">
+        <img class="portrait" src="photo.png" alt="Portrait de Chaymae Al Mouttaki">
+        <h1>Chaymae Al Mouttaki</h1>
+        <p class="role">Pilote EBOM &amp; étudiante M2I</p>
+        <p>Fès, Maroc<br><a href="mailto:shaimaemouttaki@gmail.com">shaimaemouttaki@gmail.com</a></p>
+        <a class="button" href="CV_Chaymae_Al_Mouttaki.pdf" download="CV_Chaymae_Al_Mouttaki.pdf">
+          Télécharger le CV en PDF <span aria-hidden="true">↓</span>
+        </a>
+        <a class="button" href="CV_Chaymae_Al_Mouttaki.docx" download="CV_Chaymae_Al_Mouttaki.docx">
+          Télécharger le CV en Word <span aria-hidden="true">↓</span>
+        </a>
+      </aside>
+      <article class="cv-card">
+        <div class="eyebrow">Curriculum vitæ</div>
+        <h2>Expérience &amp; formation</h2>
+        <section class="section">
+          <h3>Expérience professionnelle</h3>
+          <div class="item">
+            <strong>Pilote EBOM — MG2 Engineering</strong>
+            <span>Expérience en industrie</span>
+          </div>
+        </section>
+        <section class="section">
+          <h3>Formation</h3>
+          <div class="item">
+            <strong>Master 1 M2I — ENSA de Fès</strong>
+            <span>Mécatronique et systèmes industriels</span>
+          </div>
+        </section>
+        <section class="section">
+          <h3>Compétences</h3>
+          <div class="tags">
+            <span class="tag">Gestion EBOM</span>
+            <span class="tag">Mécatronique</span>
+            <span class="tag">Amélioration continue</span>
+            <span class="tag">Systèmes industriels</span>
+          </div>
+        </section>
+        <section class="section">
+          <h3>Contact</h3>
+          <div class="item">
+            <strong><a href="tel:+212769476529">+212 7 69 47 65 29</a></strong>
+            <span>Disponible pour échanger au sujet d'une opportunité ou d'un projet.</span>
+          </div>
+        </section>
+      </article>
+    </div>
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>© <span id="year">2026</span> Chaymae Al Mouttaki</span>
+      <a href="index.html">Retour au portfolio ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
