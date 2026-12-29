@@ -104,7 +104,7 @@
       text-decoration: none;
     }
     .button:hover { background: var(--teal-dark); }
-    .cv-card { padding: 32px; } 
+    .cv-card { padding: 32px; }
     .eyebrow {
       color: var(--teal);
       font-size: .78rem;
@@ -127,7 +127,13 @@
     }
     .item { padding: 14px 0 4px; }
     .item strong { display: block; }
-    .item span { color: var(--muted); font-size: .9rem; }
+    .item span { display: block; color: var(--muted); font-size: .9rem; }
+    .item ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+      color: var(--muted);
+      font-size: .9rem;
+    }
     .tags { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 12px; }
     .tag {
       padding: 7px 10px;
@@ -170,7 +176,13 @@
         <img class="portrait" src="photo.png" alt="Portrait de Chaymae Al Mouttaki">
         <h1>Chaymae Al Mouttaki</h1>
         <p class="role">Pilote EBOM &amp; étudiante M2I</p>
-        <p>Fès, Maroc</p> <a class="button" href="CV_Chaymae_Al_Mouttaki.pdf" download="CV_Chaymae_Al_Mouttaki.pdf">Télécharger le CV en PDF <span aria-hidden="true">↓</span></a> <a class="button" href="CV_Chaymae_Al_Mouttaki.docx" download="CV_Chaymae_Al_Mouttaki.docx">Télécharger le CV en Word <span aria-hidden="true">↓</span></a>
+        <p>Fès, Maroc</p>
+        <a class="button" href="CV_Chaymae_Al_Mouttaki.pdf" download="CV_Chaymae_Al_Mouttaki.pdf">
+          Télécharger le CV en PDF <span aria-hidden="true">↓</span>
+        </a>
+        <a class="button" href="CV_Chaymae_Al_Mouttaki.docx" download="CV_Chaymae_Al_Mouttaki.docx">
+          Télécharger le CV en Word <span aria-hidden="true">↓</span>
+        </a>
       </aside>
       <article class="cv-card">
         <div class="eyebrow">Curriculum vitæ</div>
@@ -178,8 +190,40 @@
         <section class="section">
           <h3>Expérience professionnelle</h3>
           <div class="item">
-            <strong>Pilote EBOM — MG2 Engineering</strong>
+            <strong>Pilote EBOM — MG2 Engineering | Depuis 8 mois</strong>
             <span>Engineering Bill of Materials (EBOM)</span>
+            <span>Pilotage et suivi des activités EBOM au sein de l’équipe.</span>
+          </div>
+          <div class="item">
+            <strong>Stage de fin d’études — ONCF, Fès | 20 avril – 20 juin 2025</strong>
+            <ul>
+              <li>Étude et conception d’un dispositif de redressage pour les boîtes d’essieu ferroviaires.</li>
+            </ul>
+          </div>
+          <div class="item">
+            <strong>Stage technique — SIOF, Fès | 17 avril – 12 juin 2023</strong>
+            <ul>
+              <li>Analyse de la souffleuse SBO8 avec la méthode AMDEC.</li>
+              <li>Étude des étapes du raffinage jusqu’au produit fini et du fonctionnement de la souffleuse dans la chaîne de production.</li>
+              <li>Identification et priorisation des défaillances.</li>
+            </ul>
+          </div>
+          <div class="item">
+            <strong>Stage d’initiation — Commune de Fès, service électricité et eau | 1er juillet – 1er août 2022</strong>
+            <ul>
+              <li>Découverte du fonctionnement des fontaines de Fès et de leurs composants hydrauliques et pneumatiques.</li>
+            </ul>
+          </div>
+        </section>
+        <section class="section">
+          <h3>Projet académique</h3>
+          <div class="item">
+            <strong>Projet de fin de parcours — Éclairage urbain</strong>
+            <span>EST de Fès · Efficacité énergétique et maintenance des systèmes d’éclairage urbain.</span>
+            <ul>
+              <li>Analyse des composants, des normes et réglementations, et de la maintenance des systèmes d’éclairage.</li>
+              <li>Étude de cas sur l’éclairage de la ville de Fès.</li>
+            </ul>
           </div>
         </section>
         <section class="section">
@@ -196,9 +240,18 @@
             <span class="tag">Mécatronique</span>
             <span class="tag">Amélioration continue</span>
             <span class="tag">Systèmes industriels</span>
+            <span class="tag">AMDEC</span>
+            <span class="tag">Hydraulique &amp; pneumatique</span>
+            <span class="tag">Éclairage urbain</span>
           </div>
         </section>
-      <section class="section"><h3>Contact</h3><div class="item"><span>Disponible pour échanger au sujet d'une opportunité ou d'un projet.</span></div></section></article>
+        <section class="section">
+          <h3>Contact</h3>
+          <div class="item">
+            <span>Disponible pour échanger au sujet d'une opportunité ou d'un projet.</span>
+          </div>
+        </section>
+      </article>
     </div>
   </main>
   <footer>
